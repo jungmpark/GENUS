@@ -6,3 +6,7 @@ Teensy 3.6: used by Tsai lab from 2016-2026
 Teensy 4.1: used by Tsai lab from 2026+
 Arduino Uno: used by Tsai lab from 2025+
 Raspberry Pi 5: used by Tsai lab from 2025+
+
+See Lab_Light_Sound_Portable_v1.0.1.zip for detailed instructions, especially START_HERE file
+
+Special thanks to Juan Santoyo, Noah Tan, and Cheng-Yi Yang
