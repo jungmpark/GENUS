@@ -2,6 +2,7 @@ Open source Tsai lab protocol for running audiovisual gamma sensory stimulation 
 
 For full parts list, detailed protocol, video protocol, tips, and step-by-step guide for setting this in your own lab, please see Park et al. (in revision) Journal of Visualized Experiment (JoVE) manuscript. We have setups for both freely moving and head-fixed treatments.
 
+Code:
 Teensy 3.6: used by Tsai lab from 2016-2026
 Teensy 4.1: used by Tsai lab from 2026+
 Arduino Uno: used by Tsai lab from 2025+
